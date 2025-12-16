@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Writing Prompt Generator | Brynn Gines</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background-color: #f5f5f5;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background-color: #fff;
+      border-left: 6px solid #1a5276;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #1a5276;
+      text-align: center;
+    }
+
+    #prompt-box {
+      margin-top: 30px;
+      font-size: 1.2rem;
+      padding: 20px;
+      border: 1px solid #1a5276;
+      border-radius: 5px;
+      background-color: #eaf2f8;
+    }
+
+    button {
+      margin-top: 20px;
+      display: block;
+      background-color: #1a5276;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #154360;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Writing Prompt Generator</h1>
+    <p>Click the button below to generate a new international relations writing prompt:</p>
+    <div id="prompt-box">Your prompt will appear here.</div>
+    <button id="generate-btn">Generate Prompt</button>
+  </div>
+
+  <footer>
+    Developed by Brynn Gines | Academic Writing Portfolio
+  </footer>
+
+  <script>
+    const prompts = [
+      "Analyze how U.S. tariff policy affects Southeast Asian economies.",
+      "Discuss the implications of China’s Belt and Road Initiative on global trade.",
+      "Evaluate the role of the U.S. in the South China Sea territorial disputes.",
+      "Examine how Taiwan’s diplomatic strategies influence U.S.-Asia relations.",
+      "Assess the impact of U.S. sanctions on North Korea’s economic stability.",
+      "Explore how cultural history shapes China's foreign policy decisions.",
+      "Analyze the effectiveness of international alliances in deterring conflict in Asia.",
+      "Discuss the role of technological development in shaping national security strategies in East Asia.",
+      "Examine how trade wars affect both domestic employment and international relations.",
+      "Evaluate the influence of non-state actors in shaping security policy in the Asia-Pacific region."
+    ];
+
+    const promptBox = document.getElementById('prompt-box');
+    const button = document.getElementById('generate-btn');
+
+    button.addEventListener('click', () => {
+      const randomIndex = Math.floor(Math.random() * prompts.length);
+      promptBox.textContent = prompts[randomIndex];
+    });
+  </script>
+
+</body>
+</html>
